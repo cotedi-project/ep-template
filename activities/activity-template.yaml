@@ -1,0 +1,27 @@
+# id: is optional here. The filename is used
+lang: ES
+type: learning
+educational-type: Receiving
+technology-type: unplugged
+learning-task: |
+   description of the learning task performed by the students
+supporting-task: |
+   description of the support actions performed by the teachers to support the students
+interaction-mode: class
+agency: teacher
+outcomes: |
+   optional description of the expected learning outcomes of that activity
+assessment: |
+   optional description of assessing the student performance for providing feedback 
+duration: 15
+diversity-limitations: none 
+diversity-variants:
+  - id_to_alternative_activities
+  - id_to_other_alternative_activity
+resources:
+  - type: file
+    name: name of the resource (optional)
+    id: file_name
+  - type: tool
+    name: name of the tool
+    id: link to the tool (optional)
