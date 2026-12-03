@@ -43,14 +43,14 @@ learning-task: |
    description of the learning task performed by the students
 supporting-task: |
    description of the support actions performed by the teachers to support the students
-interaction-mode: class # or group, single
+interaction-mode: class
 agency: teacher 
 outcomes: |
    optional description of the expected learning outcomes of that activity
 assessment: |
    optional description of assessing the student performance for providing feedback 
-duration: 15m # planned duration in minutes (optional)
-diversity-limitations: none # hearing, seeing, mobility, language, cognition 
+duration: 15m 
+diversity-limitations: none 
 diversity-variants:
   - id_to_alternative_activities
   - id_to_other_alternative_activity
