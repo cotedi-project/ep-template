@@ -23,7 +23,7 @@ This EP has three main files:
 - `programm.yaml` - this contains the organisation of the EP. This is used on the landing
    page of the EP
 - `_layout` - a folder containing the rendering instruction of the EP.
-- `learning_resources` - additional resources provided to students
+- `resources` - additional resources provided to students
 
 
 ### Activities in an EP 
