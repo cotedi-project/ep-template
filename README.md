@@ -24,9 +24,9 @@ This EP has three main files:
    page of the EP
 - `_layout` - a folder containing the rendering instruction of the EP.
 - `resources` - additional resources provided to students
+- `activities` - (optional) folder for separate activity descriptions
 
-
-### Activities in an EP 
+### Activity Descriptions in an EP 
 
 EPs are complex worked out educational designs to be used in classrooms. For some of 
 these designs it can be useful to organize the activities separately.
@@ -34,7 +34,7 @@ these designs it can be useful to organize the activities separately.
 Each alternative consists of the following elements:
 
 ```yaml
-id: short_name_or_id_of_the_activity 
+id: short_name_or_id_of_the_activity
 lang: ES
 type: learning
 educational-type: event type 
@@ -78,8 +78,26 @@ resources:
 | `assessment` | | Optional description of assessing the student performance for providing feedback or grading |
 | `duration` | | Duration of the activity in minutes.  | 
 | `diversity-limitations` | | either of `none`, `hearing`, `seeing`, `mobility`, `cognition`, `language` (to be used with variants). If missing assume `none` |
-| `diversity-variants` | | list of activity variants for different diversity requirements. |
+| `variants` | | list of activity variants for different diversity requirements. |
 | `resources` | | references to be used as learning resources (link to files in `resources` or tools) |
+
+### Cross referencing activities
+
+For reusing activities, you can cross reference them in the program or in the variants of the activity. 
+
+In the program either include the activity in full, or use the option `idref` for cross references. 
+
+Activity references work as following.
+
+- A plain id-reference consists of the ID without any slashes (e.g., `my-fancy-activity`). A plain id-reference needs to be found in the same repository. 
+- If a id-reference contains one slash (e.g., `ep-zhaw-01/activity-01`) then it is assumed that the id is found in another CoTEDI repo.
+- If an id-reference contains two slashes (e.g., `phish108/ep-dxi/matrix-activity` then it is assumed that the id is listed in another repository on GitHub.
+
+Activities are always stored as following: 
+- In the program file under `activities` or `variants`
+- In the folder `activities`.
+
+Activities in the `variants` section are not listed in the standard program description, but are only available through cross-referencing. 
 
 ### Difference between learning activities and transitional activities
 
