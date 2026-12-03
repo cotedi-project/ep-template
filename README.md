@@ -19,7 +19,6 @@ Include a short overview how this Repository should be used.
 
 This EP has three main files: 
 
-- `metadata.yaml` - this contains the metadata to be displayed on the CoTEDI website
 - `programm.yaml` - this contains the organisation of the EP. This is used on the landing
    page of the EP
 - `_layout` - a folder containing the rendering instruction of the EP.
@@ -91,7 +90,7 @@ Activity references work as following.
 
 - A plain id-reference consists of the ID without any slashes (e.g., `my-fancy-activity`). A plain id-reference needs to be found in the same repository. 
 - If a id-reference contains one slash (e.g., `ep-zhaw-01/activity-01`) then it is assumed that the id is found in another CoTEDI repo.
-- If an id-reference contains two slashes (e.g., `phish108/ep-dxi/matrix-activity` then it is assumed that the id is listed in another repository on GitHub.
+- If an id-reference contains two slashes (e.g., `dxiai/ep-dxi/matrix-activity` then it is assumed that the id is listed in another repository on GitHub (here `dxiai/ep-dxi`).
 
 Activities are always stored as following: 
 - In the program file under `activities` or `variants`
