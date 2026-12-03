@@ -13,4 +13,13 @@ resources:
   - Tablets
 objectives: 
   - list of learning objectives 
+activities: 
+  - list of learning activities
+  - or transtional activities
+  - or activity references 
+variants: 
+  - learning activites
+  - or transitional activities
+  - that are not part of the main activity flow
+  - do not include any reference to activity files here
   
