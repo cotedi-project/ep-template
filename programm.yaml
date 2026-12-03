@@ -14,9 +14,9 @@ resources:
 objectives: 
   - list of learning objectives 
 activities: 
-  - list of learning activities
-  - or transtional activities
-  - or activity references 
+  - activity-template
+  - other-nonexisting-activity
+  - ounl-ep1/activity-0001
 variants: 
   - learning activites
   - or transitional activities
