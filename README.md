@@ -96,8 +96,8 @@ lang: ES
 type: learning
 educational-type: event type 
 technology-type: plugged
-learning-task: |
-   description of the learning task performed by the students
+task: |
+   description of the primary task (typically performed by the students)
 supporting-task: |
    description of the support actions performed by the teachers to support the students
 interaction-mode: class
@@ -125,10 +125,10 @@ resources:
 | `id` | 👍 | To be used for cross references. Required for inline activities. If each activity is stored in a file, then the filename is used. | 
 | `lang` | | Language this activity. If missing assume lang from `metadata.yaml` |
 | `type` | | Type of activity. Possible values are `learning` or `transition`. If not provided, you describe a learning activity. |
-| `educational-type` | | For learning activities the 8LE Model: possible values are: Create, Discuss, Receive, Imitate, Practice, Explore, Experiment, Reflect. For transitional activities: `inform`, `grouping`, `transfer`, `choosing`, `respond` (with feedback) |
+| `educational-type` | | For learning activities the 8LE Model: possible values are: Create, Discuss, Receive, Imitate, Practice, Explore, Experiment, Reflect. For transitional activities: `inform`, `group`, `transfer`, `choose`, `respond` (with feedback) |
 | `technology-type` | 👍 | Either of `plugged` (with computer and internet), `unplugged` (digital tools at all), `augmented` (use digital tools, but without screens or internet) |
-| `learning-task` | 👍 | Description of the learning task to be performed by the students |
-| `supporting-task` | 👍 | Description of the support actions performed by the teachers to support the students |
+| `task` | 👍 | Description of the learning task to be performed by the primary role of an activity |
+| `supporting-task` | 👍 | Description of the support actions performed by the teachers to support the primary role |
 | `interaction-mode` | | Either of `class`, `group`, `single`. if missing: `class` |
 | `agency` | | Either of `teacher` or `learner`. Flips the role of the learning activity. If missing assume `teacher` |
 | `outcomes` | | Optional description of the expected learning outcomes.  |
@@ -165,7 +165,7 @@ However, most educational programs are long running. This means teachers must tr
 learning activities in order to create the full learning experience. 
 This includes 
 - Organizing groups
-- Making choices between options, typically b voting 
+- Making choices between options, typically done by voting (see Section Choice Activities)
 - Informing students about organizational aspects (like homework 😱 or handing out material)
 - Transferring to a different setting or room (which tends to take a lot of time)
 - Responding to the students (e.g. providing feedback, summarizing the day).
@@ -177,7 +177,14 @@ A transitional activity requires the following options in the activity descripti
 - `id`
 - `lang` (if multilingual)
 - `educational-type` with one of the transitional types.
-- `supporting-task`
+- `task`
 - `resources`
 
 All other options are ignored. 
+
+## Choice activities
+
+The format allows to integrate basic choices. This allows learners to choose between different activities that then run in parallel.
+
+For such branching, there is a task description **and** a set of variant activities to choose from. These variant activities would be normally placed in the `variants` section of the program. 
+
