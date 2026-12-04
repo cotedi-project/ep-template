@@ -14,8 +14,8 @@ outcomes: |
 assessment: |
    optional description of assessing the student performance for providing feedback 
 duration: 15
-diversity-limitations: none 
-diversity-variants:
+diversity-focus: none 
+variants:
   - id_to_alternative_activities
   - id_to_other_alternative_activity
 resources:
