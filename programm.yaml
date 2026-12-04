@@ -1,18 +1,19 @@
-title: Title of your project
-description: |
-  a short description of your project. Not use more than 250 characters. This is used on the homepage. 
-age-group: 9-13 # This is the age group for which the EP is intended
-grade: Primary School # grade type of the EP according to the school system
-language: ES # language or list of languages of the provided material
-context: Classroom # "Classroom": all students are involved, "Groups": classroom with groups or teams, "Computer Lab": special room activity, "Outdoor": outside activity
-type: unplugged # "unplugged": no computer required; "plugged": computer and internet required; "augmented": some kind of technology is needed, but no screen or internet
-resources: 
-  - Resources used in the EP
-  - Robot
-  - Game
-  - Tablets
-objectives: 
-  - list of learning objectives 
+data: 
+  title: Title of your project
+  description: |
+    a short description of your project. Not use more than 250 characters. This is used on the homepage. 
+  age-group: 9-13 # This is the age group for which the EP is intended
+  grade: Primary School # grade type of the EP according to the school system
+  language: ES # language or list of languages of the provided material
+  context: Classroom # "Classroom": all students are involved, "Groups": classroom with groups or teams, "Computer Lab": special room activity, "Outdoor": outside activity
+  type: unplugged # "unplugged": no computer required; "plugged": computer and internet required; "augmented": some kind of technology is needed, but no screen or internet
+  resources: 
+    - Resources used in the EP
+    - Robot
+    - Game
+    - Tablets
+  objectives: 
+    - list of learning objectives 
 activities: 
   - activity-template
   - other-nonexisting-activity
