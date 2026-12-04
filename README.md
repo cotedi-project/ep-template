@@ -25,6 +25,58 @@ This EP has three main files:
 - `resources` - additional resources provided to students
 - `activities` - (optional) folder for separate activity descriptions
 
+### The `programm.yaml` file
+
+The `programm.yaml` file is an formal description of the educational flow. 
+
+The basic outline is as following: 
+
+```yaml
+data:
+  title: Program Title
+  description: |
+    a short description of the program. 
+  age-group:
+     min: 9
+     max: 13
+  grade: Primary School 
+  language: ES 
+  context: classroom 
+  type: unplugged
+  resources: 
+    - primary resources used in the program
+  objectives: 
+    - list of learning objectives 
+activities: 
+  - activity-template
+  - other-nonexisting-activity
+  - ounl-ep1/activity-0001
+variants: 
+  - learning activites
+  - or transitional activities
+```
+
+The `data` section contains some metadata of the program. This will be used 
+on the cotedi homepage. This section contains the following fields: 
+
+- `age-group` - suitable age range of the program. This has two subfields `min` and `max` to mark the range. 
+- `context` - context of the program, the primary context of implementing the program. `classroom` for
+  regular activities. `computer lab` for structured computer exercises, `lab` for science lab activities,
+  `field trip` for field trips
+- `description` - contains a short description about the program.
+- `grade` - school grade or `out-of-school` for informal or `open youth training` for non-formal activities.
+- `language` - the language or list of languages the program is available in.
+- `objectives` - core learning objectives of the program.
+- `resources` - list of primary resources used by the program.
+- `title` - holds the program's title
+- `type` - primary type of the activity can be of `plugged`, `unplugged`, `augmented` or `hybrid`.
+
+The `activities` section contains the primary activity flow. This section contains a list of activity
+descriptions in the sequence of implementing in the program. 
+
+The `variants` section contains a list of activity variants of activities in the main activity flow. 
+These activity are cross referenced by the primary activity of the program. 
+
 ### Activity Descriptions in an EP 
 
 EPs are complex worked out educational designs to be used in classrooms. For some of 
