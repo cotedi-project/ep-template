@@ -108,7 +108,7 @@ assessment: |
    optional description of assessing the student performance for providing feedback 
 duration: 15m 
 diversity-limitations: none 
-diversity-variants:
+variants:
   - id_to_alternative_activities
   - id_to_other_alternative_activity
 resources:
