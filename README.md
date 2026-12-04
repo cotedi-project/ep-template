@@ -107,7 +107,7 @@ outcomes: |
 assessment: |
    optional description of assessing the student performance for providing feedback 
 duration: 15m 
-diversity-limitations: none 
+diversity-focus: none 
 variants:
   - id_to_alternative_activities
   - id_to_other_alternative_activity
@@ -134,7 +134,7 @@ resources:
 | `outcomes` | | Optional description of the expected learning outcomes.  |
 | `assessment` | | Optional description of assessing the student performance for providing feedback or grading |
 | `duration` | | Duration of the activity in minutes.  | 
-| `diversity-limitations` | | either of `none`, `hearing`, `seeing`, `mobility`, `cognition`, `language` (to be used with variants). If missing assume `none` |
+| `diversity-focus` | | either of `none`, `hearing`, `seeing`, `mobility`, `cognition`, `language` (to be used with variants). If missing assume `none`. If multiple diversity aspects are addressed, then use a list with each focus considered. |
 | `variants` | | list of activity variants for different diversity requirements. |
 | `resources` | | references to be used as learning resources (link to files in `resources` or tools) |
 
