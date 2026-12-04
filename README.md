@@ -32,6 +32,7 @@ The `programm.yaml` file is an formal description of the educational flow.
 The basic outline is as following: 
 
 ```yaml
+license: https://creativecommons.org/licenses/by-sa/4.0/
 data:
   title: Program Title
   description: |
@@ -55,6 +56,11 @@ variants:
   - learning activites
   - or transitional activities
 ```
+
+The `license` filed contains a reference to the license for using, modifying, and sharing the 
+program. By default we use the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
+If you like to open or constrain your program, you must change the URL in the program *and* the content
+of the `LICENSE` file. 
 
 The `data` section contains some metadata of the program. This will be used 
 on the cotedi homepage. This section contains the following fields: 
